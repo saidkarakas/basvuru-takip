@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Başvuru takibi</title>
+<meta name="claude:search" content="İş ve staj başvurularını takip etme uygulaması. Her başvurunun durumu tek dokunuşla ilerler; bir hafta yanıt gelmezse hatırlatma metni hazırlar, yanıt oranını ve ortalama bekleme süresini gösterir. Sarı posta kutusu görünümlü, telefona uygun bir liste.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="stil.css"></head><body>
+<header><div class="k">
+  <div class="ust"><h1>Başvurularım</h1><button id="ekle" class="koyu">Başvuru ekle</button></div>
+  <dl id="sayilar"></dl>
+</div></header>
+<main class="k">
+  <p id="bilgi" class="bilgi" role="status">Kayıtlar yükleniyor</p>
+  <form id="giris" hidden><label for="anahtar">Sunucu anahtarı</label><div><input id="anahtar" type="password" autocomplete="current-password" required><button class="koyu">Gir</button></div></form>
+  <section id="isler" hidden><h2>Bugün yapılacaklar</h2><ul id="isListe"></ul></section>
+  <section id="hepsi" hidden><nav id="suz" aria-label="Duruma göre süz"></nav><ul id="liste"></ul></section>
+</main>
+<dialog id="pencere"><form id="form" method="dialog">
+  <h2 id="fBaslik"></h2>
+  <label for="firma">Firma</label><input id="firma" maxlength="120" required autocomplete="off">
+  <label for="pozisyon">Pozisyon</label><input id="pozisyon" maxlength="120" required autocomplete="off">
+  <div class="iki"><div><label for="durum">Durum</label><select id="durum"></select></div><div><label for="tarih">Tarih</label><input id="tarih" type="date" required></div></div>
+  <label for="adres">İlan linki <span>(isteğe bağlı)</span></label><input id="adres" type="url" maxlength="500" placeholder="https://" pattern="https?://.+">
+  <div class="iki"><div><label for="sonraki_is">Sıradaki iş</label><input id="sonraki_is" maxlength="200" placeholder="Telefon görüşmesi"></div><div><label for="sonraki">Günü</label><input id="sonraki" type="date"></div></div>
+  <label for="notlar">Notlar</label><textarea id="notlar" rows="3" maxlength="4000"></textarea>
+  <p id="fHata" role="alert"></p>
+  <div class="alt"><button type="button" id="vazgec">Vazgeç</button><button class="koyu">Kaydet</button></div>
+</form></dialog>
+<div id="haber" role="status"></div>
+<script type="module" src="uygulama.js"></script>
+</body></html>

@@ -1,0 +1,283 @@
+{
+ "bugun": "2026-03-20",
+ "yapilacak": [
+  {
+   "ad": "6 gün sessizlik beklenir",
+   "b": {
+    "durum": "gonderildi",
+    "sonraki": null,
+    "gecmis": [
+     {
+      "durum": "gonderildi",
+      "tarih": "2026-03-14"
+     }
+    ]
+   },
+   "beklenen": null
+  },
+  {
+   "ad": "7 gün sessizlikte hatırlatılır",
+   "b": {
+    "durum": "gonderildi",
+    "sonraki": null,
+    "gecmis": [
+     {
+      "durum": "gonderildi",
+      "tarih": "2026-03-13"
+     }
+    ]
+   },
+   "beklenen": {
+    "tur": "hatirlat",
+    "gun": 7
+   }
+  },
+  {
+   "ad": "ileri tarihli randevu hatırlatmayı susturur",
+   "b": {
+    "durum": "gonderildi",
+    "sonraki": "2026-03-25",
+    "gecmis": [
+     {
+      "durum": "gonderildi",
+      "tarih": "2026-03-01"
+     }
+    ]
+   },
+   "beklenen": null
+  },
+  {
+   "ad": "bugünkü randevu",
+   "b": {
+    "durum": "gorusme",
+    "sonraki": "2026-03-20",
+    "gecmis": [
+     {
+      "durum": "gorusme",
+      "tarih": "2026-03-10"
+     }
+    ]
+   },
+   "beklenen": {
+    "tur": "randevu",
+    "gun": 0
+   }
+  },
+  {
+   "ad": "geçmiş randevu",
+   "b": {
+    "durum": "gorusme",
+    "sonraki": "2026-03-18",
+    "gecmis": [
+     {
+      "durum": "gorusme",
+      "tarih": "2026-03-10"
+     }
+    ]
+   },
+   "beklenen": {
+    "tur": "randevu",
+    "gun": 2
+   }
+  },
+  {
+   "ad": "görüşme sonucu sorulur",
+   "b": {
+    "durum": "gorusme",
+    "sonraki": null,
+    "gecmis": [
+     {
+      "durum": "gonderildi",
+      "tarih": "2026-03-01"
+     },
+     {
+      "durum": "gorusme",
+      "tarih": "2026-03-17"
+     }
+    ]
+   },
+   "beklenen": {
+    "tur": "sonuc_sor",
+    "gun": 3
+   }
+  },
+  {
+   "ad": "ret alınca iş kalmaz",
+   "b": {
+    "durum": "ret",
+    "sonraki": "2026-03-18",
+    "gecmis": [
+     {
+      "durum": "ret",
+      "tarih": "2026-03-01"
+     }
+    ]
+   },
+   "beklenen": null
+  },
+  {
+   "ad": "hazırlıkta hatırlatma yok",
+   "b": {
+    "durum": "hazirlik",
+    "sonraki": null,
+    "gecmis": [
+     {
+      "durum": "hazirlik",
+      "tarih": "2026-01-01"
+     }
+    ]
+   },
+   "beklenen": null
+  }
+ ],
+ "ozet": [
+  {
+   "ad": "boş liste",
+   "liste": [],
+   "beklenen": {
+    "gonderilen": 0,
+    "yanitlanan": 0,
+    "oran": null,
+    "ortanca_gun": null
+   }
+  },
+  {
+   "ad": "hazırlık sayılmaz, çift sayıda yanıtta ortanca ortalanır",
+   "liste": [
+    {
+     "gecmis": [
+      {
+       "durum": "hazirlik",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "hazirlik",
+       "tarih": "2026-03-01"
+      },
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-02"
+      },
+      {
+       "durum": "gorusme",
+       "tarih": "2026-03-06"
+      },
+      {
+       "durum": "ret",
+       "tarih": "2026-03-20"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      },
+      {
+       "durum": "ret",
+       "tarih": "2026-03-12"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-05"
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "gonderilen": 3,
+    "yanitlanan": 2,
+    "oran": 67,
+    "ortanca_gun": 7.5
+   }
+  },
+  {
+   "ad": "buçuklu oran yukarı yuvarlanır",
+   "liste": [
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      },
+      {
+       "durum": "ret",
+       "tarih": "2026-03-04"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    },
+    {
+     "gecmis": [
+      {
+       "durum": "gonderildi",
+       "tarih": "2026-03-01"
+      }
+     ]
+    }
+   ],
+   "beklenen": {
+    "gonderilen": 8,
+    "yanitlanan": 1,
+    "oran": 13,
+    "ortanca_gun": 3
+   }
+  }
+ ]
+}

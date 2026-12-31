@@ -1,0 +1,10 @@
+services:
+  basvuru:
+    build: .
+    restart: unless-stopped
+    environment:
+      ANAHTAR: ${ANAHTAR:?.env dosyasına en az 16 karakterlik ANAHTAR yaz}
+    volumes: [veri:/veri]
+    ports: ["127.0.0.1:8140:8000"]
+volumes:
+  veri:
