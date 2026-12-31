@@ -24,7 +24,8 @@ Her istek `Authorization: Bearer <ANAHTAR>` başlığı ister.
 | `POST /api/basvurular/{id}/durum` | Durumu ilerletir, geçmişe yazar |
 | `DELETE /api/basvurular/{id}` | Siler |
 | `GET /api/ozet` | Yanıt oranı ve ortanca yanıt süresi |
-| `GET /takvim.ics?anahtar=...` | Takvim aboneliği |
+| `GET /api/takvim-adresi` | Takvim aboneliğinin adresini verir |
+| `GET /takvim.ics?anahtar=...` | Takvim aboneliği; kendi salt okunur anahtarını taşır |
 
 ## Kararlar
 
@@ -32,7 +33,8 @@ Her istek `Authorization: Bearer <ANAHTAR>` başlığı ister.
 - **Kurallar iki dilde, sınama tek.** Hatırlatma kuralı Python'da ve arayüzde ayrı yazılı. İkisi de `testler/ornekler.json` dosyasındaki aynı örneklerle sınanır.
 - **Tarihler Türkiye saatine göre.** Gece yarısından sonra yapılan kayıt bir önceki güne düşmez.
 - **Tek kullanıcı, tek anahtar.** Anahtar sabit sürede karşılaştırılır; 16 karakterden kısa anahtarla sunucu açılmaz.
-- **Takvim adresi anahtarı taşır**, çünkü takvim uygulamaları başlık gönderemez. Bu adresi paylaşma.
+- **Takvimin ayrı anahtarı var.** Takvim uygulamaları başlık gönderemez, anahtar adreste durur. Bu yüzden ana anahtardan türetilen, yalnızca takvimi okuyan bir anahtar kullanılır.
+- **Okuyup yazan işler tek veritabanı işleminde.** Düğmeye iki kez basılırsa ya da iki cihaz aynı anda yazarsa durum bir kez kaydedilir.
 
 ## Testler
 
