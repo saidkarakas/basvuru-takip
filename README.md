@@ -2,8 +2,6 @@
 
 İş ve staj başvurularını tek listede tutar. Bir hafta yanıt gelmezse hatırlatma metnini hazırlar, görüşmeleri telefonun takvimine verir.
 
-**Canlı dene (örnek kayıtlarla):** https://saidkarakas.com/uygulama/basvuru/
-
 Python, FastAPI, SQLite ve Docker. 46 otomatik test.
 
 ## Çalıştırma
